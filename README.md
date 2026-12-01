@@ -1,8 +1,8 @@
-﻿# page-perception
+# page-perception
 
-MCP server that gives an agent the **accessibility tree** of a page instead of a pile of pixels â€” plus a screenshot and a structural diff.
+MCP server that gives an agent the **accessibility tree** of a page instead of a pile of pixels — plus a screenshot and a structural diff.
 
-Pixels cost thousands of tokens and are non-deterministic. An AX tree is a few hundred tokens, stable, and testable â€” which is what an agent loop actually needs.
+Pixels cost thousands of tokens and are non-deterministic. An AX tree is a few hundred tokens, stable, and testable — which is what an agent loop actually needs.
 
 ## Tools
 
@@ -10,7 +10,7 @@ Pixels cost thousands of tokens and are non-deterministic. An AX tree is a few h
 |---|---|
 | `get_page_state` | AX tree (role/name/depth), title, text, latency |
 | `screenshot` | PNG base64 |
-| `diff_pages` | added / removed AX nodes between two URLs â€” for visual regression and monitoring |
+| `diff_pages` | added / removed AX nodes between two URLs — for visual regression and monitoring |
 
 ## Price
 
@@ -36,7 +36,8 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://provides-securities-cleaner-disable.trycloudflare.com/state?url=<url>`
+`https://traditions-clearly-minolta-theatre.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
