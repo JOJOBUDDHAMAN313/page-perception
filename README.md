@@ -36,8 +36,9 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://traditions-clearly-minolta-theatre.trycloudflare.com/state?url=<url>`
+`https://spears-payments-atmosphere-rep.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
 
