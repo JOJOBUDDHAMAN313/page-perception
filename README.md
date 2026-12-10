@@ -36,9 +36,10 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://visit-argument-prophet-rouge.trycloudflare.com/state?url=<url>`
+`https://knowledge-calculators-jeffrey-organisms.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
 
 
