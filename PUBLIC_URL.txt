@@ -1,1 +1,1 @@
-https://hughes-cincinnati-complex-gauge.trycloudflare.com
+https://api.trycloudflare.com
