@@ -1,1 +1,1 @@
-https://brand-seekers-floyd-except.trycloudflare.com
+https://api.trycloudflare.com
