@@ -36,9 +36,10 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://api.trycloudflare.com/state?url=<url>`
+`https://ste-advertise-playstation-gratuit.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
 
 
