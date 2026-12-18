@@ -1,1 +1,1 @@
-https://circulation-excessive-clause-nec.trycloudflare.com
+https://api.trycloudflare.com
