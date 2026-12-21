@@ -36,9 +36,10 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://sip-reduction-provision-activity.trycloudflare.com/state?url=<url>`
+`https://warned-tune-living-metropolitan.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
 
 
