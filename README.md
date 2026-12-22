@@ -36,9 +36,10 @@ accepts block; `/llms.txt` and `/agent.json` describe the surface.
 
 ## Live endpoint
 
-`https://wisdom-timing-carbon-skins.trycloudflare.com/state?url=<url>`
+`https://cancellation-invest-chelsea-ports.trycloudflare.com/state?url=<url>`
 
 Quick tunnel, so the host changes between restarts.
+
 
 
 
